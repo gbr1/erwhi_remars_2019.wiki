@@ -10,6 +10,7 @@ On Rviz, set:
 
 <br>
 You should watch something like this:<br>
-![Screen Shot 2019-05-23 at 01 27 07](https://user-images.githubusercontent.com/9216366/58215773-c37e9880-7cfb-11e9-95ee-337f9c251e03.png)
+
+![Screen Shot 2019-05-23 at 01 40 15](https://user-images.githubusercontent.com/9216366/58215831-017bbc80-7cfc-11e9-83da-047d980b9a11.png)
 
  
